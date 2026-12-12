@@ -13,6 +13,20 @@
 
 ---
 
+## Screenshots
+
+### Landing & Desktop Workspace (Dark Mode)
+![Trezva Landing Page](assets/screenshots/landing-desktop.png)
+
+![Trezva Desktop Dashboard](assets/screenshots/dashboard-desktop-dark.png)
+
+### Reports & Mobile Experience (Light Mode)
+| Reports & Analytics (Desktop) | Mobile PWA (390px Light Mode) |
+| :---: | :---: |
+| ![Trezva Reports](assets/screenshots/reports-desktop.png) | <img src="assets/screenshots/dashboard-mobile-light.png" alt="Trezva Mobile Dashboard" width="260" /> |
+
+---
+
 ## Core Highlights
 
 - **Zero-Knowledge Local Encryption**: `PBKDF2` (`SHA-256`, `200,000` iterations, 16-byte salt) + `AES-256-GCM` (fresh 12-byte IV per save) stored in IndexedDB (`TrezvaVaultDB`), plus configurable idle auto-lock.
